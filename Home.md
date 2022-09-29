@@ -12,9 +12,11 @@ function updateClocks() {
 
 function startIconTime() {
   let interval = 300000
+  // First wait for the next 5 minute interval
   var initialDelay = interval - (new Date().getTime() % interval)
   updateClocks()
   setTimeout(function(){
+    // Wait every 5 minutes to update
     updateClocks()
     setInterval(updateClocks, interval)
   }, initialDelay)
