@@ -34,33 +34,37 @@ function timeNowToUnicode() {
 CSS:
 
 ```css
-         @font-face {
-             font-family: 'ClockFace-Regular';
-             src: url('ClockFace-Regular.ttf?2534122341');
-             font-weight: normal;
-             font-style: normal;
-         }
-         @font-face {
-             font-family: 'ClockFaceRect-Regular';
-             src: url('ClockFaceRect-Regular.ttf?2534122341');
-             font-weight: normal;
-             font-style: normal;
-         }
-         @font-face {
-             font-family: 'ClockFaceSolid-Regular';
-             src: url('ClockFaceSolid-Regular.ttf?2534122341');
-             font-weight: normal;
-             font-style: normal;
-         }
-         @font-face {
-             font-family: 'ClockFaceRectSolid-Regular';
-             src: url('ClockFaceRectSolid-Regular.ttf?2534122341');
-             font-weight: normal;
-             font-style: normal;
-         }
-         .regular {font-family: "ClockFace-Regular";}
-         .solid {font-family: "ClockFaceSolid-Regular";}
-         .rect {font-family: "ClockFaceRect-Regular";}
-         .rect-solid {font-family: "ClockFaceRectSolid-Regular";}
+@font-face {
+  font-family: 'ClockFace-Regular';
+  src: url('ClockFace-Regular.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ClockFaceRect-Regular';
+  src: url('ClockFaceRect-Regular.ttf?2534122341');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+   font-family: 'ClockFaceSolid-Regular';
+   src: url('ClockFaceSolid-Regular.ttf?2534122341');
+   font-weight: normal;
+   font-style: normal;
+}
+
+@font-face {
+  font-family: 'ClockFaceRectSolid-Regular';
+  src: url('ClockFaceRectSolid-Regular.ttf?2534122341');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.regular {font-family: "ClockFace-Regular";}
+.solid {font-family: "ClockFaceSolid-Regular";}
+.rect {font-family: "ClockFaceRect-Regular";}
+.rect-solid {font-family: "ClockFaceRectSolid-Regular";}
 
 ```
